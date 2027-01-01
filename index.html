@@ -110,7 +110,7 @@ footer{padding:26px 0;text-align:center;font-size:.88rem;color:var(--mut)}
 </head>
 <body>
 <nav><div class="wrap">
- <a class="logo" href="#home">Joseph ABANAM</a>
+ <a class="logo" href="#home">Essowasinam Joseph ABANAM</a>
  <button id="burger" aria-label="Menu">Menu</button>
  <ul id="menu">
   <li><a href="#about">À propos</a></li><li><a href="#parcours">Parcours</a></li>
@@ -121,9 +121,9 @@ footer{padding:26px 0;text-align:center;font-size:.88rem;color:var(--mut)}
 
 <header class="hero" id="home">
  <div class="hero-t">
-  <h1>Joseph<br/>ABANAM</h1>
+  <h1>Essowasinam<br/>Joseph ABANAM</h1>
   <p class="role">Ingénieur Génie Électrique, Data Engineer et formateur</p>
-  <p class="sub">Je relie le monde physique à la donnée : capteurs, microcontrôleurs, pipelines temps réel et modèles d'apprentissage. J'enseigne l'électronique le jour et je termine mon Master Big Data le soir.</p>
+  <p class="sub">Je relie le monde physique à la donnée : capteurs, microcontrôleurs, pipelines temps réel et modèles d'apprentissage. J'enseigne l'électronique le jour et je prépare mon Master 2 IA et Big Data le soir.</p>
   <div class="btns"><a class="btn main" href="#projets">Voir mes projets</a><a class="btn alt" href="#contact">Me contacter</a></div>
   <p class="loc">Lomé, Togo · Enseignant au LETP Aného-Glidji</p>
  </div>
@@ -134,12 +134,12 @@ footer{padding:26px 0;text-align:center;font-size:.88rem;color:var(--mut)}
  <img data-p="2" alt="Joseph ABANAM debout près d'un tabouret, en costume beige"/>
  <div>
   <h2>À propos</h2>
-  <p>Né à Sokodé, formé à Tsévié puis à l'École Polytechnique de Lomé, je suis ingénieur en Génie Électrique. Je suis aujourd'hui enseignant en Génie Électronique, formateur en IA, robotique et impression 3D, et étudiant en Master Big Data à l'UCAO-UUT.</p>
+  <p>Né à Sokodé, formé à Tsévié puis à l'École Polytechnique de Lomé, je suis ingénieur en Génie Électrique. Je suis aujourd'hui enseignant en Génie Électronique, formateur en IA, robotique et impression 3D, et étudiant en Master 2 IA et Big Data à l'UCAO-UUT.</p>
   <p>Ce qui me distingue : je maîtrise l'électronique, la réparation de matériel et la donnée. Avec un ESP32 je mesure, avec MQTT je transporte, avec InfluxDB et MongoDB je stocke, avec Grafana je visualise. Mon objectif est de construire des solutions utiles pour l'Afrique : énergie, agriculture, santé, éducation.</p>
   <div class="facts">
    <div><b>2021</b><span>formateur en IA et robotique</span></div>
    <div><b>13+</b><span>projets techniques documentés</span></div>
-   <div><b>M1</b><span>Big Data en cours, cours du soir</span></div>
+   <div><b>M2</b><span>IA et Big Data en cours, cours du soir</span></div>
   </div>
   <dl class="sk" id="skills"></dl>
  </div>
@@ -196,10 +196,10 @@ const $=s=>document.querySelector(s);
 const skills=[["IoT et embarqué","ESP32, Arduino, Raspberry Pi, PZEM-004T, MQTT, Modbus RTU, réparation électronique"],["Big Data","Kafka, Spark Streaming, Airflow, MinIO, Superset, Docker"],["Bases de données","MongoDB, PostgreSQL, InfluxDB, SQL"],["IA et data","Python, pandas, scikit-learn, KNIME, détection d'anomalies"],["Développement","C/C++, Python, FastAPI, Streamlit, HTML/CSS, Git, LaTeX"],["Génie électrique","Photovoltaïque, PCB, PLC, impression 3D"]];
 $('#skills').innerHTML=skills.map(s=>`<div><dt>${s[0]}</dt><dd>${s[1]}</dd></div>`).join('');
 const tl=a=>a.map(e=>`<article><time>${e[0]}</time><h3>${e[1]}</h3><small>${e[2]}</small>${e[3]?`<small>${e[3]}</small>`:''}</article>`).join('');
-$('#exp').innerHTML=tl([["Déc. 2024 à aujourd'hui","Enseignant en Génie Électronique","LETP Aného-Glidji","Recruté par le concours national de l'enseignement technique."],["2021 à aujourd'hui","Formateur en IA, robotique et modélisation-impression 3D","CITIL sarl, Lomé","Cabinet d'Ingénierie des Technologies et Innovation le Leader."],["Déc. 2024 à fév. 2025","Agent technique et superviseur TIC","INSEED","Reconditionnement, réparation et installation de kits biométriques pour les cartes d'électeurs."],["Fév. à juin 2023","Technicien biométrique","SNEDAI","Même mission, pour les cartes d'électeurs au Togo."],["Sep. 2019 à août 2020","Observateur électoral national","CRETA","Élection présidentielle togolaise."]]);
-$('#edu').innerHTML=tl([["2026, en cours","Master 2 IA & Big Data (ESI)","UCAO-UUT, Lomé, cours du soir"],["2022","Licence professionnelle en Génie Électrique","École Polytechnique de Lomé (EPL-UL)"],["2021","Systèmes photovoltaïques : dimensionnement, installation, maintenance","JRDR, Tsévié"],["2019","Initiation à l'informatique","Cabinet 3A, Lomé"],["2018","Baccalauréat série F2 (Électronique)","ISSET, Tsévié"]]);
+$('#exp').innerHTML=tl([["Déc. 2024 à aujourd'hui","Enseignant en Génie Électronique","LETP Aného-Glidji","Recruté par le concours national de l'enseignement technique."],["2021 à aujourd'hui","Formateur en IA, robotique et modélisation-impression 3D","CITIL sarl, Lomé","Cabinet d'Ingénierie des Technologies et Innovation le Leader."],["Déc. 2024 à fév. 2025","Agent technique et superviseur TIC","INSEED","Reconditionnement, réparation et installation de kits biométriques pour les cartes d'électeurs."],["Fév. à juin 2025","Technicien des équipements biométriques et formateur des OPS","SNEDAI","Établissement des cartes d'électeur au Togo."],["Sep. 2019 à août 2020","Observateur électoral national","CRETA","Élection présidentielle togolaise."]]);
+$('#edu').innerHTML=tl([["2026, en cours","Master 2 IA et Big Data","UCAO-UUT, Lomé, cours du soir"],["2022","Licence professionnelle en Génie Électrique","École Polytechnique de Lomé (EPL-UL)"],["2021","Systèmes photovoltaïques : dimensionnement, installation, maintenance","JRDR, Tsévié"],["2019","Initiation à l'informatique","Cabinet 3A, Lomé"],["2018","Baccalauréat série F2 (Électronique)","ISSET, Tsévié"]]);
 const pj=[["En cours","IoT · ML","Smart Energy Monitor","Surveillance de deux circuits électriques en temps réel : 12 mesures (tension, courant, puissance, énergie, fréquence, cos φ) et détection d'anomalies par apprentissage automatique.",["2× PZEM-004T","ESP32","MQTT","InfluxDB","Grafana","scikit-learn"]],
-["Master 2","IoT · Big Data","Stockage distribué de données IoT","Mémoire de fin d'année sur le stockage de données de capteurs avec MongoDB et GridFS.",["MongoDB","GridFS","Python"]],
+["Master 1","IoT · Big Data","Stockage distribué de données IoT","Mémoire de fin d'année sur le stockage de données de capteurs avec MongoDB et GridFS.",["MongoDB","GridFS","Python"]],
 ["Terminé","Big Data","Pipeline e-commerce Olist","Flux de données en continu, de la production à la visualisation, déployé avec Docker.",["Kafka","Spark Streaming","PostgreSQL","Superset"]],
 ["Projet d'équipe","Big Data","TalentFlow","Pipeline d'ingestion pour une plateforme RH. J'ai conçu la couche d'ingestion et de nettoyage (objectifs : 95 % de déduplication, moins de 5 min de latence).",["Kafka","Spark","Airflow","MinIO","MongoDB"]],
 ["Terminé","Agriculture · ML","Prédiction du rendement du maïs au Togo","Modèle prédictif suivant la méthode CRISP-DM, avec mémoire rédigé en LaTeX.",["KNIME","CRISP-DM","LaTeX"]],
